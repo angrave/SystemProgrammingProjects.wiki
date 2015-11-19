@@ -13,3 +13,6 @@ This wiki describes some System Programming project ideas that are aimed at hono
 # Implement a pipe-like interprocess blocking queue
 * Using shared memory (mmap) and shared semaphores implement a blocking buffer that behaves like a pipe i.e. data can be streamed into or out of the buffer from one process to another. Implement `ssize_t enqueue(queue*, void*data, ssize_t bytes)` and `ssize_t dequeue(queue*, void*data, ssize_t maxbytes)` that behave like `write` and `read`.
 
+# Synchronization
+* Implement a simplified mutex lock and counting semaphore using a atomic hardware instruction (e.g. test-and-set or exchange). A real mutex needs kernel support -  a simple(non-performant) implementation might use `thread_yield` inside a busy loop when waiting to acquire the lock. See [[https://attractivechaos.wordpress.com/2011/10/06/multi-threaded-programming-efficiency-of-locking/]] for an introduction to futex locks and spinlocks.
+
