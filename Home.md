@@ -19,3 +19,10 @@ This wiki describes some System Programming project ideas and additional System 
 # Synchronization
 * Implement a simplified mutex lock and counting semaphore using a atomic hardware instruction (e.g. test-and-set or exchange). A real mutex needs kernel support -  a simple(non-performant) implementation might use `thread_yield` inside a busy loop when waiting to acquire the lock. See [[https://attractivechaos.wordpress.com/2011/10/06/multi-threaded-programming-efficiency-of-locking/]] for an introduction to futex locks and spinlocks.
 
+# More ideas
+Get involved with Angrave's Linux-In-The_Browser project
+Get involved with Angrave's ClassTranscribe (crowd-sourced transcription of lectures)
+Get involved with Angrave's ClassCapture project (distributed lecture video capture using Android & IPhone) 
+Create questions for the wiki book
+
+
