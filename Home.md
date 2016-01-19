@@ -1,5 +1,8 @@
 Welcome to the System Programming Projects wiki!
-This wiki describes some System Programming project ideas that are aimed at honors students at CS241 at UIUC.
+This wiki describes some System Programming project ideas and additional System Programming materials that are aimed at honors students at CS241 at UIUC.
+
+# Readme
+* [[Honors-Readme]]. This entry is not really a project. Instead we'll collect and organize some interesting web-articles and other resources that are beyond CS241 but are interesting for honors students.
 
 # File system projects
 * [[Fuse-fs]] Write your own filesystem! Using FUSE you can write a filesystem in user-space. Albeit a little slower than a native filesystem, FUSE filesystems are easier to write and to debug.
