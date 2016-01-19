@@ -1,5 +1,5 @@
 Welcome to the System Programming Projects wiki!
-This wiki describes some System Programming project ideas and additional System Programming materials that are aimed at honors students at CS241 at UIUC.
+This wiki describes some System Programming project ideas and additional System Programming materials that are aimed at honors students at CS241 at UIUC. Honors students should sign up for the Honors Piazza. This semester's honors course is run by graduate TA Atul (sandur2) and undergraduate Robert (rgandre2).
 
 # Readme
 * [[Honors-Readme]]. This entry is not really a project. Instead we'll collect and organize some interesting web-articles and other resources that are beyond CS241 but are interesting for honors students.
